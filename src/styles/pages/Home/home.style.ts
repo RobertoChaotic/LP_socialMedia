@@ -4,7 +4,7 @@ export const MainContainer = styled.section`
   border-radius: 5px;
   margin: 3vh 4vw;
   padding: 2em;
-  background-color: var(--secondary-bg-color);
+  background-color: rgba(0, 0, 0, 0.64);
   color: var(--white-color);
   box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.4);
 `;

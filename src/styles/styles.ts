@@ -14,20 +14,27 @@ export const GlobalStyles = createGlobalStyle`
     --secondary-bg-color: ${theme.secondaryBgColor};
     --border-color: ${theme.borderColor};
     --white-color: ${theme.whiteColor};
+   
 }
 
 body {
     font-family: "Inter", sans-serif;
     min-height: 100vh;
-    background-color: var(--bg-color);
+    background-image: url(lp.jpg);
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
     display: flex;
     justify-content: center;
     align-items: center;
+    
 }
 
 ::selection {
     background-color: var(--primary-color);
     color: var(--white-color);
+    
+    
 }
 
 `;
