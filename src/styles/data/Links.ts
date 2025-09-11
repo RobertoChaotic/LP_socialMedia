@@ -18,11 +18,11 @@ export const Links: LinkItem[] = [
   {
     id: 3,
     link: "https://www.facebook.com/leoproencatattoo",
-    text: "Adicione no facebook",
+    text: "Sigam também o Nelson o cão maravilha",
   },
   {
     id: 4,
-    link: "https://www.facebook.com/leoproencatattoo",
-    text: "Sigam também o Nelson o cão maravilha",
+    link: "https://wa.me/5511940179870",
+    text: "Contato por Whatsapp",
   },
 ];

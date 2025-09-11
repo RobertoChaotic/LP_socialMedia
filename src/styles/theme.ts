@@ -1,5 +1,5 @@
 export const theme = {
-  primaryColor: "#efb22eff",
+  primaryColor: "#2fe64dff",
   bgColor: "#1e1e1e",
   secondaryBgColor: "#2a2a2a",
   borderColor: "#3c3c3c",
